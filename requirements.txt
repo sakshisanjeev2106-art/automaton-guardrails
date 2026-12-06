@@ -1,0 +1,6 @@
+ollama>=0.4
+automata-lib>=8
+graphviz
+streamlit
+matplotlib
+pytest
